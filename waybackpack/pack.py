@@ -115,8 +115,8 @@ class Pack(object):
 
             except Exception as e:
                 if ignore_errors is True:
-                    ex_name = ".".join([e.__module__, e.__class__.__name__])
-                    logger.warn(
+                    ex_name = ".".join([e.__class__.__module__, e.__class__.__name__])
+                    logger.warning(
                         "ERROR -- {0} @ {1} -- {2}: {3}".format(
                             asset.original_url, asset.timestamp, ex_name, e
                         )
